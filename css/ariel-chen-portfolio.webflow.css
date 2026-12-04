@@ -1692,6 +1692,11 @@ blockquote {
   display: none;
 }
 
+/* Homepage featured projects: keep visible (cover-photo hide above is for project pages only) */
+.intro-image-container.top-margin---medium-space {
+  display: flex;
+}
+
 .container.top-margin---medium-space:empty {
   margin-top: 1px;
 }
